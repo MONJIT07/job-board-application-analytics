@@ -181,7 +181,7 @@ job-board-application-analytics/
 │   └── 📂 screenshots/
 │
 ├── 📂 report/
-│   └── Manager_Note.pdf
+│   └── Manager_Note.docx
 │
 ├── 📄 README.md
 └── 📄 .gitignore
