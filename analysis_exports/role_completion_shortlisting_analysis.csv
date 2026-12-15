@@ -1,0 +1,13 @@
+role_category,completion_group,total_applications,total_shortlisted,shortlisting_rate
+Data,Completed all 4 steps,64,33,51.5625
+Data,Completed fewer than 4 steps,155,16,10.32258064516129
+Design,Completed all 4 steps,54,31,57.407407407407405
+Design,Completed fewer than 4 steps,95,8,8.421052631578947
+Finance,Completed all 4 steps,38,18,47.368421052631575
+Finance,Completed fewer than 4 steps,65,5,7.6923076923076925
+Marketing,Completed all 4 steps,65,34,52.307692307692314
+Marketing,Completed fewer than 4 steps,144,15,10.416666666666668
+Operations,Completed all 4 steps,40,20,50.0
+Operations,Completed fewer than 4 steps,99,14,14.14141414141414
+Software,Completed all 4 steps,142,59,41.54929577464789
+Software,Completed fewer than 4 steps,239,16,6.694560669456067
